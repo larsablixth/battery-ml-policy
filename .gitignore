@@ -1,0 +1,9 @@
+ml_model.pkl
+ml_training_data.parquet
+.price_cache/
+.pvgis_cache/
+.weather_cache/
+__pycache__/
+*.pyc
+.env
+schedule.json
